@@ -1,0 +1,29 @@
+nav ul {
+  list-style: none;      /* enlève les puces */
+  margin: 0;
+  padding: 0;
+  display: flex;         /* met les éléments en ligne */
+  gap: 20px;             /* espace entre les éléments */
+  background-color: #333;
+}
+/* enlève le soulignement */
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  display: block;
+}
+/* effet au survol */
+nav ul li a:hover {
+  background-color: #555; 
+
+}
+/* Police de texte */
+body {
+  font-family: 'Roboto', sans-serif;
+}
+/* Attribut de classe */
+.texte {
+  color: blue;
+  font-size: 20px;
+}
